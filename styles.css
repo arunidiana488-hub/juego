@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+.gameboard {
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+.color {
+  width: 100%;
+  height: 80px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+.celeste { background-color: lightblue; }
+.violeta { background-color: violet; }
+.naranja { background-color: orange; }
+.verde { background-color: green; }
+.btn-start {
+  width: 100%;
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
